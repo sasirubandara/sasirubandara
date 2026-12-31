@@ -1,6 +1,10 @@
 <!-- PROFILE VIEWS COUNTER -->
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=sasirubandara&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/sasirubandara?label=Followers&style=flat&color=green" alt="GitHub Followers">
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/sasirubandara?label=Total%20Stars&style=flat&color=yellow" alt="Total Stars">
 </p>
 
 <!-- PROFILE INTRO -->
@@ -21,7 +25,7 @@
   </h3>
 
   <p align="center">
-    Building high-performance technology at the intersection of Applied AI, Cloud Infrastructure, and Scalable Software Architecture. I view software engineering as an exercise in structural problem-solving, clean code standards, and systematic system optimization.
+    Building high-performance technology at the intersection of Applied AI, Cloud Infrastructure, and Scalable Software Architecture.<br>I view software engineering as an exercise in structural problem-solving, clean code standards, and systematic system optimization.
   </p>
 </div>
 
@@ -64,7 +68,7 @@
   Higher Diploma in **Computer Engineering with Applied AI** at the **Institute of Computer Engineering Technology (iCET)**.
 
 - 🏫 **Academic Background:**  
-  Completed G.C.E. Advanced Level in the NON (Science) Stream (Combined Mathematics, Physics, ICT) at **Dharmaraja College, Kandy**. Active executive contributor in the ICT and Science Societies.
+  Completed G.C.E. Advanced Level in the NON (Science) Stream (Combined Mathematics, Physics, ICT) at **Dharmaraja College, Kandy**. Active executive contributor in the Science and ICT Societies.
 
 - 🚀 **Core Technical Focus:**  
   Applied Machine Learning, Systems Architecture, Cloud Infrastructure, and High-Performance Full-Stack Web Applications.
